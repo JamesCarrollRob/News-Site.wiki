@@ -1,0 +1,1 @@
+Welcome to the News-Site wiki! This project is my first foray into front end web development. I will utilize what I have learned both in treehouse and on my own. The site content, True News Network, will largely be satire and humorous...in a dry sort of way!
